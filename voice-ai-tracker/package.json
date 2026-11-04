@@ -1,0 +1,16 @@
+{
+  "name": "voice-ai-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Speak. Understand. Act. A voice expense and reminder tracker (React + Express).",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run build && npm start --prefix server",
+    "test": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
