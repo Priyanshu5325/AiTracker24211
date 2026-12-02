@@ -1,4 +1,3 @@
-// Thin wrapper around fetch for the Express API.
 async function request(path, options = {}) {
   let res;
   try {
